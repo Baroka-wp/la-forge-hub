@@ -2455,6 +2455,17 @@ body:has(.home-landing) .site-footer {
   color: var(--primary);
 }
 
+button.admin-back-link {
+  display: block;
+  margin-top: 12px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
 .admin-content {
   flex: 1;
   min-width: 0;
