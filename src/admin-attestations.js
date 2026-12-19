@@ -1,5 +1,5 @@
 import { fetchAdminAttestations } from './api.js';
-import { wrapAdminPage } from './admin.js';
+import { wrapAdminPage } from './admin-shell.js';
 
 const PAGE_SIZE = 25;
 
